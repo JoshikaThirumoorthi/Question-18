@@ -1,0 +1,191 @@
+/* Basic CSS Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e2e8f0; /* Simple grey-blue background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  padding: 20px;
+}
+
+/* Clean, Simple Card Structure */
+.card {
+  background-color: white;
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+  border-radius: 12px;      /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Card Header Container */
+.card-header {
+  background-color: #4a90e2; /* Nice solid blue */
+  padding: 30px 20px;
+}
+
+/* Event Image */
+.event-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;        /* Keeps image looking nice */
+  border-radius: 50%;       /* Makes the square image a circle */
+  border: 3px solid white;  /* White rim around image */
+}
+
+/* Card Content Styling */
+.card-body {
+  padding: 20px;
+}
+
+.event-name {
+  color: #333333;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.event-details {
+  margin-bottom: 25px;
+}
+
+.event-date, .event-location {
+  color: #666666;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Primary Action Button */
+.btn-primary {
+  background-color: #4a90e2; /* Matches the header color */
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+.btn-primary:hover {
+  background-color: #357abd; /* Darker blue on hover */
+}
+
+/* Secondary Action Button (Cancel) */
+.btn-secondary {
+  background-color: #e0e0e0;
+  color: #333333;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+.btn-secondary:hover {
+  background-color: #cccccc;
+}
+
+/* Modal Background Overlay */
+.modal-overlay {
+  position: fixed; /* Fixes it completely over screen */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* White Modal Box */
+.modal-content {
+  background-color: white;
+  border-radius: 8px;
+  padding: 25px;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* Simple flex layout for Modal title & close button */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 10px;
+}
+
+.modal-header h3 {
+  color: #333333;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  color: #888888;
+  cursor: pointer;
+}
+
+/* Clean Form inputs */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;   /* Allows input to fall below the label */
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #444444;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Error message box */
+.error-message {
+  background-color: #ffe6e6;
+  color: #cc0000;
+  border: 1px solid #cc0000;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Arranging the forms save & cancel buttons side by side */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+/* Making sure cancel button and save button stretch naturally if space gets tight */
+.modal-actions .btn-primary, .modal-actions .btn-secondary {
+  flex: 1; /* Makes them share equal space */
+}
